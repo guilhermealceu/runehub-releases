@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-30",
   "apps": [
     {
       "id": "steins_tracker",
@@ -16,7 +16,7 @@
       "source": {
         "type": "github-release",
         "repo": "guilhermealceu/steins-tracker",
-        "assetPattern": "^SteinsTracker-Setup-\\d+\\.\\d+\\.\\d+\\.exe$"
+        "assetPattern": "^SteinsTracker-Installer-\\d+\\.\\d+\\.\\d+\\.exe$"
       },
       "windows": {
         "registryDisplayName": "SteinsTracker",
